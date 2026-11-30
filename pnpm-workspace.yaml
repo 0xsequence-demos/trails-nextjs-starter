@@ -1,0 +1,2 @@
+overrides:
+  'fast-xml-parser@>=5.0.0 <5.12.0': '>=5.12.0 <6'
